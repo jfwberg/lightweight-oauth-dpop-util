@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Safe correlation identifiers and error codes for Lightweight - OAuth DPoP Util; contains no plaintext nonce values.</description>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <label>DPoP Nonce Failure</label>
+    <nameField>
+        <displayFormat>NONCE-{000000}</displayFormat>
+        <label>Reference</label>
+        <type>AutoNumber</type>
+    </nameField>
+    <pluralLabel>DPoP Nonce Failures</pluralLabel>
+    <sharingModel>Private</sharingModel>
+</CustomObject>

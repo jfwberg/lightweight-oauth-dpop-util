@@ -1,0 +1,10 @@
+# Repository documentation and local development artifacts are not package metadata.
+**/*.md
+**/project-template/**
+**/node_modules/**
+**/.sf/**
+**/.sfdx/**
+**/.git/**
+**/jsconfig.json
+**/__tests__/**
+**/.eslintrc.json

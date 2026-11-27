@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <classAccesses>
+        <apexClass>NonceAdmin</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <customPermissions>
+        <enabled>true</enabled>
+        <name>Nonce_Admin</name>
+    </customPermissions>
+    <description>Grants only Nonce_Admin</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Nonce_Admin</label>
+    <objectPermissions>
+        <allowCreate>false</allowCreate>
+        <allowDelete>false</allowDelete>
+        <allowEdit>false</allowEdit>
+        <allowRead>true</allowRead>
+        <modifyAllRecords>false</modifyAllRecords>
+        <object>DPoPNonceFailure__c</object>
+        <viewAllRecords>true</viewAllRecords>
+    </objectPermissions>
+    <fieldPermissions>
+        <editable>false</editable>
+        <field>DPoPNonceFailure__c.Code__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>false</editable>
+        <field>DPoPNonceFailure__c.CorrelationId__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+</PermissionSet>

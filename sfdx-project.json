@@ -1,0 +1,23 @@
+{
+  "packageDirectories": [
+    {
+      "versionName": "v68.0 - 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "path": "force-app",
+      "default": true,
+      "package": "Lightweight - OAuth DPoP Util",
+      "versionDescription": "Reusable OAuth 2.0 DPoP proofs, certificate key identities, Named Credential formulas, and isolated nonce storage for Salesforce.",
+      "postInstallScript": "DPoPNonceInstall"
+    }
+  ],
+  "name": "lightweight-oauth-dpop-util",
+  "namespace": "oauth",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "68.0",
+  "packageAliases": {
+    "Lightweight - OAuth DPoP Util": "0HoP3000000026fKAA",
+    "Lightweight - OAuth DPoP Util@0.1.0-1": "04tP3000002Lp6PIAS",
+    "Lightweight - OAuth DPoP Util@0.1.0-2": "04tP3000002LtrZIAS",
+    "Lightweight - OAuth DPoP Util@0.1.0-3": "04tP3000002MBTVIA4"
+  }
+}

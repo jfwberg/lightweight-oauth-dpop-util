@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomPermission xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Nonce utility operation: Nonce_Write_Shared</description>
+    <isLicensed>false</isLicensed>
+    <label>Nonce_Write_Shared</label>
+</CustomPermission>

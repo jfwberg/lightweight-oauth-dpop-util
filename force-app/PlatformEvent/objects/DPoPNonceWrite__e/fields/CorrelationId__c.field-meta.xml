@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CorrelationId__c</fullName>
+    <label>CorrelationId__c</label>
+    <length>32</length>
+    <type>Text</type>
+</CustomField>

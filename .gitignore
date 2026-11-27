@@ -1,0 +1,9 @@
+.sf/
+.sfdx/
+.vscode/
+node_modules/
+logs/
+*.log
+.env
+.DS_Store
+Thumbs.db

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <classAccesses>
+        <apexClass>DPoPEncoding</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>DPoPKey</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>DPoPProof</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>DPoPResponse</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <description>Reusable DPoP proof and encoding helpers. Does not grant nonce read or write permissions.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>DPoP Utilities</label>
+</PermissionSet>
